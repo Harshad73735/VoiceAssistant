@@ -38,7 +38,7 @@
 // export default run;
 import { GoogleGenAI } from "@google/genai";
 
-const ai = new GoogleGenAI({ apiKey: "AIzaSyDrSEfURak3aOQjM2S1CSrutFcW8FLSjsY" });
+const ai = new GoogleGenAI({ apiKey });
 
 async function main(prompt) {
   const response = await ai.models.generateContent({
