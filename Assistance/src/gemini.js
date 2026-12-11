@@ -1,4 +1,4 @@
-// let apiKey="AIzaSyDrSEfURak3aOQjM2S1CSrutFcW8FLSjsY";
+
 
 // // To run this code you need to install the following dependencies:
 // // npm install @google/genai mime
